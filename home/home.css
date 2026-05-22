@@ -1,0 +1,227 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(151, 210, 210);
+}
+nav{
+    height: 72px;
+    width: 75%;
+    border:1px solid grey;
+    margin: 20px auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 23px;
+    gap:15px;
+    padding: 28px;
+    border-radius: 35px;
+    box-shadow: 0px 0px 8px rgb(0, 0, 0.06);
+    /* background-color: rgb(197, 111, 125); */
+}
+
+nav #navbar_opt{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-basis: 25%;
+
+}
+#navbar_opt a{
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+nav #logo>h1{
+    font-size: 30px;
+    font-weight: 700;
+}
+nav #logo>h1::first-letter{
+    color: orangered;
+    font-size: 35px;
+}
+#search_box{
+    width:300px;
+    height: 42px;
+    display: flex;
+    border:1px solid grey;
+    border-radius: 25px ;
+}
+
+#search_box input{
+    width:270px;
+    height: 100%;
+    border:none;
+    outline:none;
+    padding-left: 20px;
+    border-radius: 25px 5px 5px 25px;
+    font-size: 20px;
+}
+
+#search_box #search_logo{
+    height: 42px;
+    width: 42px;
+    display: flex;
+    align-items: center;   /* vertical center */
+    justify-content: center;
+    background-color: blue;
+    border-radius: 0 25px 25px 0;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+
+a::after{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background-color: blue;
+    transition: width 0.5s ease;
+}
+
+a:hover::after{
+    width: 100%;
+}
+
+#navbar_opt a:hover{
+    color: blue;
+}
+
+#search_box:focus-within{
+    box-shadow: 0px 0px 10px rgb(101, 103, 199);
+}
+#cart:hover{
+    transition: all 0.3s linear;
+    color: blue;
+}
+
+#product_cont main{
+    width: 350px;
+    margin-top: 10px;
+    height: 500px;
+    background-color: white;
+}
+#product_cont{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+}
+#img{
+    height: 300px;
+    width: 350px;
+    background-color: pink;
+}
+#product_cont>main img{
+    height: 300px;
+    width: 350px;
+    transition: transform 0.5s ease-in-out;
+}
+img:hover{
+
+    transform: scale(1.15);
+}
+
+#product_cont>main h3{
+    text-align: center;
+    margin-top: 10px;
+    font-size: 22px;
+    /* font-weight: 600; */
+}
+
+#desc{
+    display: flex;
+    flex-wrap: wrap;
+
+}
+#rating{
+    background-color: green;
+}
+
+#desc>button{
+    /* background-image: linear-gradient(to bottom left,white,grey); */
+
+    width: 150px;
+    height: 50px;
+    margin: 10px;
+    border:none;
+    outline:none;
+    color: black;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+/* #det{
+    background-color: blueviolet;
+    /* border-radius: 45px; */
+
+#groups{
+    width: 40px;
+    height: 35px;
+    /* background-color: red; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    display: none;
+}
+#hamburger{
+    display: none;
+}
+#groups span{
+    display: block;
+    width: 40px;
+    height: 4px;
+    background-color: black;
+}
+
+@media (max-width:750px){
+    #navbar_opt div,#search_box,#cart{
+        display: none;
+    }
+    #groups{
+    display: flex;
+    margin-left: 280px;
+    /* width: 75%; */
+    /* justify-content: space-between; */
+} 
+    #hamburger:checked~#navbar_opt div,#hamburger:checked~#search_box,#hamburger:checked~#cart{
+        display: flex;
+        /* top: 100px;
+        position: absolute */
+    }
+    nav{
+    width: 90%;
+    height: auto;
+    padding: 15px 30px 0px 30px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+#navbar_opt{
+    margin-left: 200px;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+}
+#search_box{
+    margin-left: 200px;
+}
+#search_box input{
+    width: 85%;
+    font-size: 16px;
+}
+
+#cart{
+    width: 100%;
+    padding-left: 320px;
+}
+}
+
